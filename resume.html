@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoganjana Resume</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:30px;
+}
+
+.resume{
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    display:grid;
+    grid-template-columns:320px 1fr;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    border-radius:15px;
+    overflow:hidden;
+}
+
+/* LEFT SIDE */
+
+.sidebar{
+    background:linear-gradient(180deg,#0f172a,#1e3a8a);
+    color:white;
+    padding:30px;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.profile img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.profile h1{
+    font-size:28px;
+    margin-top:15px;
+}
+
+.profile p{
+    color:#cbd5e1;
+}
+
+.section{
+    margin-top:25px;
+}
+
+.section h2{
+    font-size:18px;
+    margin-bottom:12px;
+    border-bottom:2px solid rgba(255,255,255,0.3);
+    padding-bottom:6px;
+}
+
+.contact p,
+.languages p{
+    margin:10px 0;
+    font-size:14px;
+}
+
+.skill{
+    background:rgba(255,255,255,0.15);
+    padding:8px 12px;
+    border-radius:20px;
+    display:inline-block;
+    margin:5px;
+    font-size:13px;
+}
+
+.soft-skill{
+    margin:8px 0;
+}
+
+/* RIGHT SIDE */
+
+.content{
+    padding:35px;
+}
+
+.heading{
+    margin-bottom:25px;
+}
+
+.heading h2{
+    color:#1e3a8a;
+    font-size:30px;
+}
+
+.heading p{
+    color:#555;
+    margin-top:8px;
+    line-height:1.6;
+}
+
+.content-section{
+    margin-bottom:30px;
+}
+
+.content-section h3{
+    color:#1e3a8a;
+    margin-bottom:15px;
+    border-left:5px solid #2563eb;
+    padding-left:10px;
+}
+
+.timeline-item{
+    margin-bottom:20px;
+    padding-left:20px;
+    border-left:2px solid #2563eb;
+    position:relative;
+}
+
+.timeline-item::before{
+    content:"";
+    width:12px;
+    height:12px;
+    background:#2563eb;
+    border-radius:50%;
+    position:absolute;
+    left:-7px;
+    top:4px;
+}
+
+.timeline-item h4{
+    color:#111827;
+}
+
+.timeline-item span{
+    color:#64748b;
+    font-size:14px;
+}
+
+.timeline-item ul{
+    margin-top:8px;
+    padding-left:18px;
+}
+
+.timeline-item li{
+    margin-bottom:5px;
+}
+
+.project-card{
+    background:#f8fafc;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+    border-left:4px solid #2563eb;
+}
+
+.project-card h4{
+    color:#1e293b;
+    margin-bottom:8px;
+}
+
+.project-card p{
+    color:#555;
+    line-height:1.6;
+}
+
+.achievement{
+    background:#eff6ff;
+    padding:15px;
+    border-radius:10px;
+    border-left:5px solid #2563eb;
+}
+
+@media(max-width:900px){
+    .resume{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- LEFT SIDE -->
+
+    <div class="sidebar">
+
+        <div class="profile">
+            <img src="c:\Users\Yoganjana\Downloads\anjana-photo.jpeg" alt="Profile">
+            <h1>YOGANJANA L</h1>
+            <p>Artificial Intelligence & Data Science Student</p>
+        </div>
+
+        <div class="section contact">
+            <h2>Contact</h2>
+            <p>📞 +91 6382384349</p>
+            <p>✉️ yoganjana06@gmail.com</p>
+            <p>🔗 LinkedIn Profile</p>
+            <p>💻 GitHub Portfolio</p>
+        </div>
+
+        <div class="section">
+            <h2>Technical Skills</h2>
+
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Streamlit</span>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">Jupyter</span>
+            <span class="skill">VS Code</span>
+        </div>
+
+        <div class="section">
+            <h2>Soft Skills</h2>
+            <p class="soft-skill">✔ Team Work</p>
+            <p class="soft-skill">✔ Communication</p>
+            <p class="soft-skill">✔ Leadership</p>
+            <p class="soft-skill">✔ Problem Solving</p>
+        </div>
+
+        <div class="section languages">
+            <h2>Languages</h2>
+            <p>🇮🇳 Tamil</p>
+            <p>🇬🇧 English</p>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="content">
+
+        <div class="heading">
+            <h2>Career Objective</h2>
+            <p>
+                Passionate Artificial Intelligence and Data Science student with
+                strong interests in Machine Learning, Data Analytics, and Web Development.
+                Seeking opportunities to apply technical skills in real-world projects
+                while continuously learning emerging technologies.
+            </p>
+        </div>
+
+        <div class="content-section">
+            <h3>Education</h3>
+
+            <div class="timeline-item">
+                <h4>B.Tech Artificial Intelligence & Data Science</h4>
+                <span>Karpagam College of Engineering | 2024 - Present</span>
+                <p>CGPA: 7.4</p>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Higher Secondary Education</h4>
+                <span>Shikshaa Public School | 2023 - 2024</span>
+                <p>Percentage: 63%</p>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Secondary Education</h4>
+                <span>Sri Jayendra Golden Jubilee School | 2021 - 2022</span>
+                <p>Percentage: 68%</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h3>Projects</h3>
+
+            <div class="project-card">
+                <h4>Online Food Delivery Web Page</h4>
+                <p>
+                    Built a responsive food ordering website using HTML, CSS,
+                    JavaScript with attractive UI and food ordering functionality.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h4>YouTube Video Sentiment Analyzer</h4>
+                <p>
+                    Developed a machine learning application using Python and
+                    Google APIs to analyze YouTube comments and classify sentiments.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h4>Voice Emotion Detection System</h4>
+                <p>
+                    Built a CNN-based emotion recognition model from speech audio
+                    and deployed it using Streamlit for real-time prediction.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="content-section">
+            <h3>Certifications</h3>
+
+            <div class="timeline-item">
+                <h4>Introduction to HTML</h4>
+                <span>Simplilearn | Apr 2025 - May 2025</span>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Python Programming</h4>
+                <span>GUVI | Aug 2025 - Sept 2025</span>
+            </div>
+        </div>
+
+        <div class="content-section">
+    <h3>Workshops & Seminars</h3>
+
+    <div class="timeline-item">
+        <h4>International Academic Exposure</h4>
+        <span>Young Leaders Global Immersion Program – UAE Edition</span><br>
+        <span><em>GlobalXcelerate, Dubai | Jan 2026 – Feb 2026</em></span>
+
+        <ul>
+            <li>Completed 8-day international immersion program.</li>
+            <li>Attended academic sessions at Zayed University (UAE).</li>
+            <li>Participated in workshops on innovation, entrepreneurship, and global business ecosystems.</li>
+            <li>Engaged with startup accelerators and technology companies.</li>
+        </ul>
+    </div>
+
+    <div class="timeline-item">
+        <h4>Workshop</h4>
+        <span>Artificial Intelligence & Data Sciences – Master Class</span><br>
+        <span><em>Zayed University, UAE | Jan 27–30, 2026</em></span>
+
+        <ul>
+            <li>Attended 4-day workshop on AI and Data Science.</li>
+            <li>Covered AI fundamentals, data-driven decision making, and real-world applications.</li>
+            <li>Participated in faculty-led sessions and discussions.</li>
+        </ul>
+    </div>
+
+    <div class="timeline-item">
+        <h4>Seminar</h4>
+        <span>Odoo Education Day</span><br>
+        <span><em>Odoo | January 2026</em></span>
+
+        <ul>
+            <li>Attended seminar on ERP systems and business process management.</li>
+            <li>Gained exposure to Odoo modules and enterprise workflows.</li>
+        </ul>
+    </div>
+        <div class="content-section">
+            <h3>Achievements</h3>
+
+            <div class="achievement">
+                <strong>2nd Place - Hackathon "Heading for the Future"</strong>
+                <p>
+                    Recognized for innovation, teamwork, creativity,
+                    and problem-solving abilities in a competitive environment.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
